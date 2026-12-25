@@ -41,7 +41,7 @@ Kaedwen-Home/
 
 ```bash
 git clone https://github.com/manas-verma11/Kaedwen-Home-.git
-cd Kaedwen-Home-
+cd Kaedwen-Home
 ```
 
 Open `index.html` in your browser or use VS Code Live Server.
