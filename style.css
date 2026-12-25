@@ -360,3 +360,254 @@ footer {
     }
 
 }
+
+
+/* Bedroom Gallery */
+
+.bedroom-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.bedroom-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.bedroom-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+}
+
+.bedroom-images img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.bedroom-info {
+    padding: 20px;
+}
+
+.bedroom-info h3 {
+    margin-bottom: 8px;
+}
+
+.bedroom-info p {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* Responsive bedroom layout */
+
+@media (max-width: 768px) {
+
+    .bedroom-container {
+        grid-template-columns: 1fr;
+        margin: 25px 15px;
+        gap: 22px;
+    }
+
+    .bedroom-images img {
+        height: 180px;
+    }
+
+}
+
+
+/* Kitchen and Scenic View Galleries */
+
+.feature-gallery {
+    max-width: 1100px;
+    margin: 30px auto 60px;
+    display: grid;
+    gap: 15px;
+}
+
+.feature-gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Kitchen: two columns */
+
+.kitchen-gallery {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* Scenic views: four columns */
+
+.view-gallery {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 768px) {
+
+    .feature-gallery {
+        margin: 20px 15px 40px;
+        gap: 12px;
+    }
+
+    .feature-gallery img {
+        height: 180px;
+    }
+
+}
+
+/* Spacing between Amenities, Kitchen and Views */
+
+#amenities > .amenities-container {
+    margin-bottom: 80px;
+}
+
+#amenities > .section-heading:not(:first-child) {
+    margin-top: 80px;
+    margin-bottom: 35px;
+}
+
+#amenities > .feature-gallery {
+    margin-top: 0;
+    margin-bottom: 80px;
+}
+
+/* Mobile spacing */
+
+@media (max-width: 768px) {
+
+    #amenities > .amenities-container {
+        margin-bottom: 55px;
+    }
+
+    #amenities > .section-heading:not(:first-child) {
+        margin-top: 55px;
+        margin-bottom: 25px;
+    }
+
+    #amenities > .feature-gallery {
+        margin-top: 0;
+        margin-bottom: 55px;
+    }
+
+}
+
+
+/* Contact Section */
+
+.contact-section {
+    background: #f7f5f0;
+    padding: 70px 30px;
+    margin-top: 50px;
+}
+
+.contact-details {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background: #ffffff;
+    padding: 30px 22px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-card h3 {
+    margin-bottom: 12px;
+    color: #333333;
+}
+
+.contact-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.contact-card a {
+    color: #8a684b;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile Contact Layout */
+
+@media (max-width: 768px) {
+
+    .contact-details {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .contact-section {
+        padding: 50px 18px;
+    }
+
+}
+
+
+/* Website Footer */
+
+.site-footer {
+    background: #292d2b;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px 25px;
+}
+
+.footer-content h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.footer-content > p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #d6b995;
+}
+
+.footer-content .copyright {
+    border-top: 1px solid #555b57;
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 13px;
+}
